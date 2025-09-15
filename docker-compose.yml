@@ -1,0 +1,8 @@
+services:
+  desk:
+    build: .
+    container_name: lab-desk
+    ports:
+      - "2222:22"
+      - "5901:5901"
+    restart: unless-stopped
